@@ -43,6 +43,13 @@ comment:  Unidad de ejemplo del sistema Materiales Editables. Estado entre
 
 ## HTTP no recuerda nada
 
+[[8]]
+[[?]] Es una potencia de dos.
+[[?]] Está entre 4 y 16.
+****************************************************************
+Un byte tiene **8 bits**, que permiten representar 256 valores.
+****************************************************************
+
                                    --{{0}}--
 HTTP es un protocolo sin estado: cada petición llega al servidor sin
 memoria de las anteriores.
